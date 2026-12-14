@@ -90,3 +90,10 @@ in the same process (on a slower day for the laptop than the table above):
   timing prefill and decode showed why.
 - **Inject the model.** `create_app(load=...)` lets the tests swap in a fake model, so
   they run in a second without torch.
+
+## Data
+
+`bulletins.json` holds example avalanche bulletins from the
+[WSL Institute for Snow and Avalanche Research SLF](https://www.slf.ch), licensed
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The API's answers are model
+output, not official SLF information.
